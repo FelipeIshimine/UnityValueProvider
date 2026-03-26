@@ -1,0 +1,10 @@
+{
+  "name": "com.kodachi.value-provider",
+  "version": "1.0.0",
+  "displayName": "Value Provider",
+  "description": "Generic ValueProvider<T> that unifies inline serialized data and ScriptableObject asset references behind a single serialized field.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Kodachi Games"
+  }
+}

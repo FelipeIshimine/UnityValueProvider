@@ -1,0 +1,10 @@
+{
+  "name": "Kodachi.ValueProvider",
+  "rootNamespace": "Kodachi",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kodachi.ValueProvider.Editor",
+  "rootNamespace": "Kodachi.Editor",
+  "references": [
+    "Kodachi.ValueProvider"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": false
+}
